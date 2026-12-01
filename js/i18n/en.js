@@ -185,6 +185,11 @@
       ctaButton: 'View GitHub',
       tagLabels: { 'API REST': 'REST API', 'Automação': 'Automation' },
       items: {
+        braindocs: {
+          title: 'Brain-Docs (Capstone)',
+          desc: 'Document audit system with fully local AI (Ollama), my Software Engineering capstone. Every citation in the opinion opens at the exact passage in the PDF, with norm-validity checks, exhaustive search and a reproducible dossier sealed with SHA-256. FastAPI, React and Electron.',
+          linkLabel: 'View on GitHub'
+        },
         goportunitties: {
           title: 'Goportunitties',
           desc: 'Full dashboard and REST API in Go (Gin + GORM + SQLite) with a React web interface to search, publish and track tech job listings in real time.',
