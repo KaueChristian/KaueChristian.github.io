@@ -48,8 +48,21 @@
 
   const projects = [
     {
-      id: 'goportunitties',
+      id: 'braindocs',
       num: '01',
+      tags: ['Python', 'FastAPI', 'React', 'TypeScript', 'Electron', 'Ollama', 'RAG'],
+      url: 'https://github.com/KaueChristian/Brain-Docs',
+      locked: false,
+      thumbClass: 'project__thumb--7',
+      glyph: '',
+      glow: true,
+      accent: '#2F6B57',
+      accent2: '#B85E28',
+      accent3: '#6EBEA0'
+    },
+    {
+      id: 'goportunitties',
+      num: '02',
       tags: ['Golang', 'React', 'TypeScript', 'SQLite', 'API REST'],
       url: 'https://github.com/KaueChristian/Goportunitties',
       locked: false,
@@ -62,7 +75,7 @@
     },
     {
       id: 'urlcraft',
-      num: '02',
+      num: '03',
       tags: ['Flask', 'Vue.js', 'Python'],
       url: 'https://urlcraft-fv59.onrender.com',
       locked: false,
@@ -75,7 +88,7 @@
     },
     {
       id: 'studysync',
-      num: '03',
+      num: '04',
       tags: ['Python', 'FastAPI', 'React', 'SQLite', 'WebSocket'],
       url: 'https://github.com/KaueChristian/StudySync',
       locked: false,
@@ -88,7 +101,7 @@
     },
     {
       id: 'estoque',
-      num: '04',
+      num: '05',
       tags: ['Python', 'SQLite', 'Tkinter'],
       url: 'https://github.com/KaueChristian',
       locked: true,
@@ -97,7 +110,7 @@
     },
     {
       id: 'bot',
-      num: '05',
+      num: '06',
       tags: ['Python', 'Selenium', 'Automação'],
       url: 'https://github.com/KaueChristian',
       locked: true,

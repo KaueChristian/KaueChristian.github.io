@@ -156,6 +156,8 @@
 .project__thumb--3 { background: linear-gradient(135deg, #ef6ea8, #a83b70); }
 .project__thumb--4 { background: linear-gradient(135deg, #f0925f, #b8582f); }
 .project__thumb--5 { background: #0b0b0c url("../../assets/urlcraft-thumb.svg?v=2") center / cover no-repeat; }
+.project__thumb--7 { background: #f2f2f2 url("../../assets/braindocs-thumb.png?v=1") center / cover no-repeat; }
+.project__thumb--7 .project__num { color: rgba(43, 36, 32, 0.28); }
 .project__thumb--6 { background: #f6f1e6 url("../../assets/studysync-thumb.svg?v=1") center / cover no-repeat; }
 
 .project__body {

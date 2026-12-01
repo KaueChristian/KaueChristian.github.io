@@ -185,6 +185,11 @@
       ctaButton: 'Ver GitHub',
       tagLabels: { 'API REST': 'API REST', 'Automação': 'Automação' },
       items: {
+        braindocs: {
+          title: 'Brain-Docs (TCC)',
+          desc: 'Sistema de auditoria de documentos com IA 100% local (Ollama), meu TCC de Engenharia de Software. Cada citação do parecer abre no trecho exato do PDF, com checagem de vigência das normas, varredura exaustiva e dossiê reproduzível com selo SHA-256. FastAPI, React e Electron.',
+          linkLabel: 'Ver no GitHub'
+        },
         goportunitties: {
           title: 'Goportunitties',
           desc: 'Painel completo e API REST em Go (Gin + GORM + SQLite) com interface web em React para busca, publicação e métricas de vagas tech em tempo real.',
